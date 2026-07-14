@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Style Quiz — SoftEdge Interiors</title>
+    <meta name="description"
+        content="Discover your interior design personality. Take our free 5-question quiz and reveal your unique design style.">
+    <link rel="stylesheet" href="style.css">
+    <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html" class="logo">Soft<span>Edge</span></a>
+        <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="quiz.html" class="active" style="color:var(--color-accent);">Style Quiz</a></li>
+            <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <img src="https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=1920&q=80" alt="Design style quiz">
+        <div class="page-hero-content">
+            <h1>Find Your Style</h1>
+            <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Style Quiz</p>
+        </div>
+    </section>
+
+    <!-- QUIZ INTRO -->
+    <section class="section-padding" style="padding-bottom: 40px;">
+        <div class="container text-center" style="max-width:700px;">
+            <span class="section-label">5 Questions · 2 Minutes</span>
+            <h2 class="section-title">What's Your Design Persona?</h2>
+            <p class="section-subtitle" style="margin-bottom:0;">Answer honestly — there are no wrong answers. We'll
+                reveal your unique interior design personality and suggest a tailored style direction.</p>
+        </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section class="quiz-section" id="quizSection">
+        <div class="container quiz-wrap">
+
+            <!-- Progress -->
+            <div class="quiz-progress-wrap">
+                <div class="quiz-progress-bar-outer">
+                    <div class="quiz-progress-bar-inner" id="progressBar"></div>
+                </div>
+                <span class="quiz-step-count"><span id="currentStep">0</span> / 5 answered</span>
+            </div>
+
+            <!-- Form -->
+            <form id="quizForm">
+
+                <!-- Q1 -->
+                <div class="quiz-card animate-on-scroll">
+                    <h3 class="quiz-question"><span class="q-num">01</span>Your ideal Sunday at home looks like…</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="minimalist">
+                            <span class="option-body"><span class="opt-icon">📖</span><span>Reading by a clean,
+                                    clutter-free window with a single candle</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="classic">
+                            <span class="option-body"><span class="opt-icon">☕</span><span>Sipping tea in a room full of
+                                    warm wood and antique charm</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="boho">
+                            <span class="option-body"><span class="opt-icon">🎨</span><span>Hosting friends in your
+                                    colourful, eclectic, layered living space</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="luxury">
+                            <span class="option-body"><span class="opt-icon">🥂</span><span>Relaxing in a sleek, curated
+                                    space with a glass of champagne</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="quiz-card animate-on-scroll">
+                    <h3 class="quiz-question"><span class="q-num">02</span>Your go-to colour palette is…</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="minimalist">
+                            <span class="option-body"><span class="opt-icon">🤍</span><span>Whites, greys, warm
+                                    off-whites, and natural stone tones</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="classic">
+                            <span class="option-body"><span class="opt-icon">🟫</span><span>Deep greens, burgundy,
+                                    caramel, and antique gold</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="boho">
+                            <span class="option-body"><span class="opt-icon">🧡</span><span>Earthy terracotta, sage
+                                    green, dusty rose, and indigo</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="luxury">
+                            <span class="option-body"><span class="opt-icon">✨</span><span>Champagne, charcoal, emerald,
+                                    and midnight navy</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="quiz-card animate-on-scroll">
+                    <h3 class="quiz-question"><span class="q-num">03</span>Your dream furniture is…</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="minimalist">
+                            <span class="option-body"><span class="opt-icon">🌿</span><span>Simple, natural, functional
+                                    — oak, linen, and clean geometric lines</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="classic">
+                            <span class="option-body"><span class="opt-icon">🛋️</span><span>Ornate, carved wood with
+                                    plush velvet upholstery</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="boho">
+                            <span class="option-body"><span class="opt-icon">🪑</span><span>Hand-crafted, vintage,
+                                    mismatched — full of personality and stories</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="luxury">
+                            <span class="option-body"><span class="opt-icon">💎</span><span>Custom-made with marble,
+                                    brass accents, and rich leather</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="quiz-card animate-on-scroll">
+                    <h3 class="quiz-question"><span class="q-num">04</span>One word to describe your perfect home…</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="minimalist">
+                            <span class="option-body"><span class="opt-icon">🕊️</span><span><strong>Serene</strong> —
+                                    calm, peaceful, and free of distractions</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="classic">
+                            <span class="option-body"><span class="opt-icon">🏛️</span><span><strong>Timeless</strong> —
+                                    refined, elegant, and always in style</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="boho">
+                            <span class="option-body"><span class="opt-icon">🌈</span><span><strong>Soulful</strong> —
+                                    layered, expressive, and full of stories</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="luxury">
+                            <span class="option-body"><span class="opt-icon">👑</span><span><strong>Opulent</strong> —
+                                    dramatic, impressive, and indulgent</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="quiz-card animate-on-scroll">
+                    <h3 class="quiz-question"><span class="q-num">05</span>When you enter a room, you first notice…</h3>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="minimalist">
+                            <span class="option-body"><span class="opt-icon">💨</span><span>How airy, uncluttered, and
+                                    spacious it feels</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="classic">
+                            <span class="option-body"><span class="opt-icon">🔍</span><span>The architectural details
+                                    and quality of craftsmanship</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="boho">
+                            <span class="option-body"><span class="opt-icon">🖼️</span><span>The personality and unique
+                                    story told by each piece</span></span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="luxury">
+                            <span class="option-body"><span class="opt-icon">🤩</span><span>The wow factor — the
+                                    statement, quality, and drama</span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="quiz-submit-row">
+                    <button type="button" class="btn btn-primary quiz-submit-btn" id="quizSubmitBtn"
+                        onclick="showQuizResult()" disabled>
+                        Reveal My Style &rarr;
+                    </button>
+                    <p class="quiz-submit-hint" id="quizHint">Answer all 5 questions to reveal your design persona</p>
+                </div>
+
+            </form>
+
+            <!-- RESULT -->
+            <div class="quiz-result" id="quizResult">
+                <div class="result-emoji" id="resultEmoji">✨</div>
+                <span class="section-label">Your Design Persona</span>
+                <h2 class="result-title" id="resultTitle">Modern Luxury</h2>
+                <p class="result-desc" id="resultDesc"></p>
+                <div class="result-palette" id="resultPalette"></div>
+                <div class="result-moodboard" id="resultMoodboard"></div>
+                <div class="result-actions">
+                    <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+                    <button class="btn btn-dark" onclick="resetQuiz()">Retake Quiz</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+                    <p>Creating timeless interiors that balance comfort, elegance, and functionality.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Pinterest">📌</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Residential Design</a></li>
+                        <li><a href="services.html">Commercial Spaces</a></li>
+                        <li><a href="services.html">Renovation Planning</a></li>
+                        <li><a href="services.html">Space Planning</a></li>
+                        <li><a href="services.html">Lighting Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul>
+                        <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+                        <li>📞 +91 82961 94772</li>
+                        <li>✉️ vamshitharp@gmail.com</li>
+                        <li>🕐 Mon – Sat: 10 AM – 7 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2025 SoftEdge Interiors. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+
+    <script>
+        /* Quiz Data */
+        const STYLES = {
+            minimalist: {
+                emoji: '🕊️',
+                label: 'The Minimalist',
+                desc: 'You believe less is more. Your ideal space is uncluttered, serene, and deeply functional — where every object has a purpose and beauty lies in simplicity and restraint.',
+                colours: ['#f9f7f4', '#e8e3db', '#c4b9a8', '#8a7968', '#4a4035'],
+                imgs: [
+                    'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=360&q=80',
+                    'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=360&q=80',
+                    'https://images.unsplash.com/photo-1449247709967-d4461a6a6103?w=360&q=80',
+                    'https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=360&q=80'
+                ]
+            },
+            classic: {
+                emoji: '🏛️',
+                label: 'The Classicist',
+                desc: 'You appreciate heritage, craftsmanship, and enduring elegance. Your home tells a story of tradition — rich textures, warm hues, and architectural details that stand the test of time.',
+                colours: ['#f8f0e3', '#d4a96a', '#8B4513', '#3d2b1f', '#1a0f0a'],
+                imgs: [
+                    'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=360&q=80',
+                    'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=360&q=80',
+                    'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=360&q=80',
+                    'https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=360&q=80'
+                ]
+            },
+            boho: {
+                emoji: '🌈',
+                label: 'The Free Spirit',
+                desc: 'Your home is a curated collection of memories, cultures, and textures — earthy, handcrafted, and utterly unique. Every corner tells a different story, and that\'s exactly how you like it.',
+                colours: ['#e8c99a', '#c25e3a', '#8faf7e', '#6b5b9e', '#3a2e1f'],
+                imgs: [
+                    'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=360&q=80',
+                    'https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=360&q=80',
+                    'https://images.unsplash.com/photo-1524634126442-357e0eac3c14?w=360&q=80',
+                    'https://images.unsplash.com/photo-1519710164239-da123dc3800a?w=360&q=80'
+                ]
+            },
+            luxury: {
+                emoji: '👑',
+                label: 'Modern Luxury',
+                desc: 'You live for the extraordinary. Your space is a bold statement of sophistication — custom materials, dramatic lighting, and an unapologetic celebration of the finest things life has to offer.',
+                colours: ['#f5f0e8', '#c9a96e', '#2d2d44', '#1a1a2e', '#0a0a15'],
+                imgs: [
+                    'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=360&q=80',
+                    'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=360&q=80',
+                    'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=360&q=80',
+                    'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=360&q=80'
+                ]
+            }
+        };
+
+        let answeredCount = 0;
+
+        document.querySelectorAll('.quiz-option input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', () => {
+                const siblings = document.querySelectorAll(`input[name="${radio.name}"]`);
+                siblings.forEach(r => r.closest('.quiz-option').classList.remove('selected'));
+                radio.closest('.quiz-option').classList.add('selected');
+
+                const allChecked = document.querySelectorAll('#quizForm input:checked');
+                const uniqueQ = new Set([...allChecked].map(r => r.name));
+                answeredCount = uniqueQ.size;
+
+                document.getElementById('currentStep').textContent = answeredCount;
+                document.getElementById('progressBar').style.width = (answeredCount * 20) + '%';
+
+                const btn = document.getElementById('quizSubmitBtn');
+                const hint = document.getElementById('quizHint');
+                if (answeredCount === 5) {
+                    btn.disabled = false;
+                    hint.textContent = 'You\'re ready! Click to reveal your style.';
+                    hint.style.color = 'var(--color-accent)';
+                }
+            });
+        });
+
+        function showQuizResult() {
+            const scores = { minimalist: 0, classic: 0, boho: 0, luxury: 0 };
+            document.querySelectorAll('#quizForm input:checked').forEach(r => scores[r.value]++);
+            const winner = Object.keys(scores).reduce((a, b) => scores[a] >= scores[b] ? a : b);
+            const data = STYLES[winner];
+
+            document.getElementById('resultEmoji').textContent = data.emoji;
+            document.getElementById('resultTitle').textContent = data.label;
+            document.getElementById('resultDesc').textContent = data.desc;
+
+            document.getElementById('resultPalette').innerHTML =
+                data.colours.map(c => `<span class="colour-swatch" style="background:${c}" title="${c}"></span>`).join('');
+
+            document.getElementById('resultMoodboard').innerHTML =
+                data.imgs.map(src => `<img src="${src}" alt="Mood board inspiration" loading="lazy">`).join('');
+
+            document.getElementById('quizForm').style.display = 'none';
+            const result = document.getElementById('quizResult');
+            result.style.display = 'block';
+            result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetQuiz() {
+            document.getElementById('quizForm').style.display = 'block';
+            document.getElementById('quizResult').style.display = 'none';
+            document.querySelectorAll('.quiz-option').forEach(o => o.classList.remove('selected'));
+            document.querySelectorAll('#quizForm input').forEach(r => r.checked = false);
+            answeredCount = 0;
+            document.getElementById('currentStep').textContent = '0';
+            document.getElementById('progressBar').style.width = '0%';
+            document.getElementById('quizSubmitBtn').disabled = true;
+            const hint = document.getElementById('quizHint');
+            hint.textContent = 'Answer all 5 questions to reveal your design persona';
+            hint.style.color = '';
+            document.getElementById('quizSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    </script>
+
+</body>
+
+</html>

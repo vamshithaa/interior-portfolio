@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — SoftEdge Interiors</title>
+  <meta name="description"
+    content="Learn about SoftEdge Interiors — our story, design philosophy, creative process, and the talented team behind every project.">
+  <link rel="stylesheet" href="style.css">
+  <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="logo">Soft<span>Edge</span></a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quiz.html" style="color:var(--color-accent);">Style Quiz</a></li>
+      <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1920&q=80" alt="Interior design studio">
+    <div class="page-hero-content">
+      <h1>About Us</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; About</p>
+    </div>
+  </section>
+
+  <!-- ABOUT INTRO -->
+  <section class="section-padding">
+    <div class="container about-section">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+        alt="SoftEdge Interiors founder" class="animate-on-scroll">
+      <div class="about-text animate-on-scroll">
+        <span class="section-label">Our Story</span>
+        <h2>A Passion for Purposeful Design</h2>
+        <p>Founded in 2013, SoftEdge Interiors was born from a simple belief — that beautifully designed spaces can
+          profoundly impact how we live, work, and feel. What started as a small studio in Hyderabad has grown into a
+          trusted name across India.</p>
+        <p>Our founder, inspired by the interplay between architecture and human emotion, set out to build a practice
+          where design isn't decoration — it's a meaningful dialogue between space and soul.</p>
+        <p>Over the past 12 years, we've had the privilege of transforming over 350 spaces, earning the trust of
+          homeowners and businesses who share our vision for excellence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">What We Believe</span>
+      <h2 class="section-title">Our Design Philosophy</h2>
+      <p class="section-subtitle">Three pillars that guide every project we undertake.</p>
+    </div>
+    <div class="container">
+      <div class="philosophy-grid stagger-children">
+        <div class="philosophy-card animate-on-scroll">
+          <span class="icon">🕰️</span>
+          <h3>Timeless Elegance</h3>
+          <p>We design spaces that transcend trends — interiors that feel just as fresh and relevant ten years from now
+            as they do today.</p>
+        </div>
+        <div class="philosophy-card animate-on-scroll">
+          <span class="icon">🌿</span>
+          <h3>Sustainable Craft</h3>
+          <p>We source eco-friendly materials and partner with responsible artisans, because beautiful design should
+            never come at the planet's expense.</p>
+        </div>
+        <div class="philosophy-card animate-on-scroll">
+          <span class="icon">🤝</span>
+          <h3>Client-First Approach</h3>
+          <p>Your vision is our north star. We listen deeply, collaborate openly, and deliver interiors that are
+            uniquely and unmistakably yours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS TIMELINE -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">How We Work</span>
+      <h2 class="section-title">Our Design Process</h2>
+      <p class="section-subtitle">A structured yet flexible journey from your first idea to the final reveal.</p>
+    </div>
+    <div class="container">
+      <div class="process-timeline stagger-children">
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">01</div>
+          <h3>Discover</h3>
+          <p>We begin with an in-depth consultation to understand your lifestyle, preferences, and aspirations for the
+            space.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">02</div>
+          <h3>Concept</h3>
+          <p>Our team creates mood boards, color palettes, and preliminary layouts that bring your vision into focus.
+          </p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">03</div>
+          <h3>Design</h3>
+          <p>Detailed floor plans, 3D visualizations, and material selections are developed and refined with your
+            feedback.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">04</div>
+          <h3>Deliver</h3>
+          <p>We oversee procurement, installation, and styling — handing you a finished space that exceeds expectations.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">The People Behind the Design</span>
+      <h2 class="section-title">Meet Our Team</h2>
+      <p class="section-subtitle">A diverse group of designers, architects, and creators united by a passion for
+        beautiful spaces.</p>
+    </div>
+    <div class="container">
+      <div class="team-grid stagger-children">
+        <div class="team-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Ananya Desai">
+          <div class="info">
+            <h3>Ananya Desai</h3>
+            <span class="role">Founder &amp; Lead Designer</span>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="Vikram Rao">
+          <div class="info">
+            <h3>Vikram Rao</h3>
+            <span class="role">Senior Architect</span>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Meera Kapoor">
+          <div class="info">
+            <h3>Meera Kapoor</h3>
+            <span class="role">Interior Stylist</span>
+          </div>
+        </div>
+        <div class="team-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Rohan Patel">
+          <div class="info">
+            <h3>Rohan Patel</h3>
+            <span class="role">Project Manager</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="animate-on-scroll">Let's Create Something Beautiful</h2>
+      <p class="animate-on-scroll">Ready to work with our team? Schedule a free consultation and let's bring your vision
+        to life.</p>
+      <a href="contact.html" class="btn btn-primary animate-on-scroll">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+          <p>Creating timeless interiors that balance comfort, elegance, and functionality. Trusted by homeowners and
+            businesses across India since 2013.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Spaces</a></li>
+            <li><a href="services.html">Renovation Planning</a></li>
+            <li><a href="services.html">Space Planning</a></li>
+            <li><a href="services.html">Lighting Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+            <li>📞 +91 82961 94772</li>
+            <li>✉️ vamshitharp@gmail.com</li>
+            <li>🕐 Mon – Sat: 10 AM – 7 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 SoftEdge Interiors. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

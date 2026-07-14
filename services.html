@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — SoftEdge Interiors</title>
+  <meta name="description"
+    content="Explore our interior design services — residential design, commercial spaces, renovation planning, space planning, furniture curation, and lighting design.">
+  <link rel="stylesheet" href="style.css">
+  <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="logo">Soft<span>Edge</span></a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quiz.html" style="color:var(--color-accent);">Style Quiz</a></li>
+      <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1920&q=80" alt="Interior design services">
+    <div class="page-hero-content">
+      <h1>Our Services</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Services</p>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Comprehensive Design Solutions</h2>
+      <p class="section-subtitle">From concept to completion, we offer every service you need to create your ideal
+        space.</p>
+    </div>
+    <div class="container">
+      <div class="services-grid stagger-children">
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🏠</div>
+          <h3>Residential Interior Design</h3>
+          <p>We create homes that are as functional as they are beautiful. From cozy apartments to sprawling villas, our
+            designs reflect your personality and enhance your everyday life.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🏢</div>
+          <h3>Commercial Design</h3>
+          <p>First impressions matter. We design offices, restaurants, retail stores, and hospitality spaces that
+            reinforce your brand and inspire productivity.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🔨</div>
+          <h3>Renovation Planning</h3>
+          <p>Breathe new life into existing spaces with our renovation expertise. We handle everything from structural
+            changes to finish selections.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">📐</div>
+          <h3>Space Planning</h3>
+          <p>Maximize every square foot with intelligent space planning. We optimize traffic flow, zoning, and spatial
+            relationships for seamless living.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🪑</div>
+          <h3>Furniture Curation</h3>
+          <p>Access our curated network of local and international furniture brands. We source, specify, and arrange
+            pieces that complete your design narrative.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">💡</div>
+          <h3>Lighting Design</h3>
+          <p>The right lighting transforms a room. We create layered lighting schemes that balance ambiance,
+            functionality, and architectural drama.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">Our Approach</span>
+      <h2 class="section-title">How We Work</h2>
+      <p class="section-subtitle">A seamless three-step process designed for clarity and confidence.</p>
+    </div>
+    <div class="container">
+      <div class="process-timeline stagger-children" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">01</div>
+          <h3>Consult</h3>
+          <p>We meet to discuss your goals, budget, timeline, and design preferences. This is where your vision begins
+            to take shape.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">02</div>
+          <h3>Create</h3>
+          <p>Our designers develop detailed concepts, mood boards, 3D renders, and material palettes for your review and
+            approval.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-number">03</div>
+          <h3>Complete</h3>
+          <p>We manage procurement, oversee contractors, and handle the installation — delivering a turnkey space you'll
+            love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">Investment</span>
+      <h2 class="section-title">Pricing Packages</h2>
+      <p class="section-subtitle">Transparent pricing designed to suit different scopes and budgets.</p>
+    </div>
+    <div class="container">
+      <div class="pricing-grid stagger-children">
+        <div class="pricing-card animate-on-scroll">
+          <h3>Essential</h3>
+          <div class="price">₹1.5L</div>
+          <span class="price-subtitle">Starting price per room</span>
+          <ul>
+            <li>Initial consultation</li>
+            <li>Concept mood board</li>
+            <li>Space layout plan</li>
+            <li>Color palette selection</li>
+            <li>2 revision rounds</li>
+          </ul>
+          <a href="contact.html" class="btn btn-dark">Get Started</a>
+        </div>
+        <div class="pricing-card featured animate-on-scroll">
+          <span class="badge">Most Popular</span>
+          <h3>Premium</h3>
+          <div class="price">₹3.5L</div>
+          <span class="price-subtitle">Starting price per room</span>
+          <ul>
+            <li>Everything in Essential</li>
+            <li>3D visualization renders</li>
+            <li>Furniture &amp; material sourcing</li>
+            <li>Project management</li>
+            <li>Unlimited revisions</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Get Started</a>
+        </div>
+        <div class="pricing-card animate-on-scroll">
+          <h3>Luxury</h3>
+          <div class="price">₹7L+</div>
+          <span class="price-subtitle">Starting price per room</span>
+          <ul>
+            <li>Everything in Premium</li>
+            <li>Custom furniture design</li>
+            <li>Artisan collaborations</li>
+            <li>Full turnkey execution</li>
+            <li>Post-project styling session</li>
+          </ul>
+          <a href="contact.html" class="btn btn-dark">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COST ESTIMATOR -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">Get a Rough Estimate</span>
+      <h2 class="section-title">Cost Calculator</h2>
+      <p class="section-subtitle">Adjust the inputs below to get an approximate cost range for your project. Final
+        quotes are provided after your free consultation.</p>
+    </div>
+    <div class="container" style="max-width:860px;">
+      <div class="estimator-card">
+        <div class="estimator-grid">
+          <div class="est-field">
+            <label for="estRoom">Room Type</label>
+            <select id="estRoom" onchange="updateEstimate()">
+              <option value="">Select a room type</option>
+              <option value="bedroom">Bedroom</option>
+              <option value="livingroom">Living Room</option>
+              <option value="kitchen">Kitchen / Dining</option>
+              <option value="bathroom">Bathroom</option>
+              <option value="office">Home Office</option>
+              <option value="fullhome">Full Home / Villa</option>
+            </select>
+          </div>
+          <div class="est-field">
+            <label for="estPackage">Design Package</label>
+            <select id="estPackage" onchange="updateEstimate()">
+              <option value="">Select a package</option>
+              <option value="essential">Essential</option>
+              <option value="premium">Premium (Most Popular)</option>
+              <option value="luxury">Luxury</option>
+            </select>
+          </div>
+          <div class="est-field">
+            <label for="estSqft">Room Size — <span id="sqftVal">300</span> sq ft</label>
+            <input type="range" id="estSqft" min="100" max="3000" value="300" step="50"
+              oninput="document.getElementById('sqftVal').textContent=this.value; updateEstimate();">
+          </div>
+          <div class="est-field">
+            <label for="estMaterial">Material Quality</label>
+            <select id="estMaterial" onchange="updateEstimate()">
+              <option value="">Select material grade</option>
+              <option value="standard">Standard</option>
+              <option value="premium">Premium</option>
+              <option value="ultra">Ultra Premium</option>
+            </select>
+          </div>
+        </div>
+        <div class="estimator-result">
+          <div>
+            <div class="est-result-label">Estimated Cost Range</div>
+            <div class="est-result-value" id="estResult">Select options above</div>
+            <div class="est-disclaimer">* Indicative estimate only. Actual cost depends on site conditions, finish
+              selections, and scope of work.</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Get Exact Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">Common Questions</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Answers to the questions we hear most often from new clients.</p>
+    </div>
+    <div class="container">
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">How long does a typical interior design project take? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Timelines vary by scope. A single room typically takes 4–6 weeks, while a full-home project can range
+              from 3–6 months. We'll provide a detailed timeline during your consultation.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you work with a specific design style? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>We're style-agnostic. Whether you love modern minimalism, warm traditional, or bohemian chic, our team
+              adapts to your aesthetic preferences and creates a cohesive design around them.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I hire you for just one room? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Absolutely! We take on projects of all sizes — from a single room refresh to entire home transformations.
+              Our Essential package is perfect for individual rooms.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you handle construction and renovation work? <span
+              class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Yes, our Premium and Luxury packages include full project management. We work with trusted contractors
+              and oversee all construction, plumbing, electrical, and finishing work.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What is the initial consultation like? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>The first meeting is free and lasts about 60 minutes. We discuss your goals, budget, timeline, and
+              lifestyle. We may visit the space (or review photos) and then provide a proposal within 3–5 business days.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="animate-on-scroll">Have a Project in Mind?</h2>
+      <p class="animate-on-scroll">Tell us about your space and we'll craft a personalized proposal just for you.</p>
+      <a href="contact.html" class="btn btn-primary animate-on-scroll">Book a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+          <p>Creating timeless interiors that balance comfort, elegance, and functionality. Trusted by homeowners and
+            businesses across India since 2013.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Spaces</a></li>
+            <li><a href="services.html">Renovation Planning</a></li>
+            <li><a href="services.html">Space Planning</a></li>
+            <li><a href="services.html">Lighting Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+            <li>📞 +91 82961 94772</li>
+            <li>✉️ vamshitharp@gmail.com</li>
+            <li>🕐 Mon – Sat: 10 AM – 7 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 SoftEdge Interiors. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    /* Cost Estimator */
+    const EST_RATES = {
+      bedroom: { essential: 850, premium: 1600, luxury: 3000 },
+      livingroom: { essential: 1000, premium: 1900, luxury: 3600 },
+      kitchen: { essential: 750, premium: 1450, luxury: 2600 },
+      bathroom: { essential: 650, premium: 1250, luxury: 2300 },
+      office: { essential: 900, premium: 1700, luxury: 3100 },
+      fullhome: { essential: 700, premium: 1350, luxury: 2600 }
+    };
+    const MAT_MULT = { standard: 1, premium: 1.35, ultra: 1.75 };
+
+    function updateEstimate() {
+      const room = document.getElementById('estRoom').value;
+      const pkg = document.getElementById('estPackage').value;
+      const sqft = parseInt(document.getElementById('estSqft').value);
+      const mat = document.getElementById('estMaterial').value;
+      const el = document.getElementById('estResult');
+
+      if (!room || !pkg || !mat) { el.textContent = 'Select options above'; return; }
+
+      const rate = EST_RATES[room][pkg] * MAT_MULT[mat];
+      const min = Math.round(rate * sqft);
+      const max = Math.round(rate * sqft * 1.22);
+
+      const fmt = n => n >= 100000 ? '\u20B9' + (n / 100000).toFixed(1) + 'L' : '\u20B9' + (n / 1000).toFixed(0) + 'K';
+      el.textContent = fmt(min) + ' \u2013 ' + fmt(max);
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auth | SoftEdge Interiors</title>
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: #1a1a2e;
+      --color-accent: #c9a96e;
+      --color-accent-hover: #b8953d;
+      --color-cream: #faf8f5;
+      --color-white: #ffffff;
+      --color-grey: #6b7280;
+      --font-heading: 'Cormorant Garamond', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-cream);
+      color: var(--color-primary);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .auth-wrapper {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      animation: fadeIn 1s ease-out;
+    }
+
+    /* Left Side: Image */
+    .image-side {
+      flex: 1.2;
+      position: relative;
+      overflow: hidden;
+      display: none;
+      /* Hidden on mobile */
+    }
+
+    @media (min-width: 992px) {
+      .image-side {
+        display: block;
+      }
+    }
+
+    .image-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 10s linear;
+    }
+
+    .image-side:hover img {
+      transform: scale(1.1);
+    }
+
+    .image-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(26, 26, 46, 0.4), rgba(201, 169, 110, 0.2));
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 60px;
+      color: var(--color-white);
+    }
+
+    .image-overlay h1 {
+      font-family: var(--font-heading);
+      font-size: 3.5rem;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeInUp 0.8s var(--transition) 0.5s forwards;
+    }
+
+    .image-overlay p {
+      font-size: 1.1rem;
+      max-width: 400px;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      opacity: 0;
+      animation: fadeInUp 0.8s var(--transition) 0.7s forwards;
+    }
+
+    /* Right Side: Form */
+    .form-side {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      background: var(--color-white);
+      position: relative;
+    }
+
+    .form-container {
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .logo span {
+      color: var(--color-accent);
+    }
+
+    .form-box {
+      position: absolute;
+      width: 100%;
+      transition: var(--transition);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(20px);
+    }
+
+    .form-box.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(0);
+      position: relative;
+    }
+
+    h2 {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--color-grey);
+      font-size: 0.9rem;
+      margin-bottom: 30px;
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+      color: var(--color-primary);
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 12px 0;
+      border: none;
+      border-bottom: 1px solid #e2e8f0;
+      outline: none;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: var(--transition);
+      background: transparent;
+    }
+
+    .input-group input:focus {
+      border-bottom-color: var(--color-accent);
+    }
+
+    .input-group .focus-line {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--color-accent);
+      transition: var(--transition);
+    }
+
+    .input-group input:focus~.focus-line {
+      width: 100%;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      background: var(--color-primary);
+      color: var(--color-white);
+      border: none;
+      font-family: var(--font-body);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: var(--transition);
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+
+    .btn:hover {
+      background: var(--color-accent);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(201, 169, 110, 0.2);
+    }
+
+    .switch-text {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: var(--color-grey);
+    }
+
+    .switch-text span {
+      color: var(--color-accent);
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: 5px;
+      transition: 0.3s;
+    }
+
+    .switch-text span:hover {
+      color: var(--color-accent-hover);
+      text-decoration: underline;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="auth-wrapper">
+    <!-- Image Side -->
+    <div class="image-side">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop"
+        alt="Interior Design">
+      <div class="image-overlay">
+        <h1>Crafting Your<br>Dream Space.</h1>
+        <p>Experience the perfect blend of elegance and functionality with SoftEdge Interiors.</p>
+      </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="form-side">
+      <!-- <a href="index.html" class="back-to-home">← Back to Home</a> -->
+
+      <div class="form-container">
+        <div class="logo">SoftEdge<span>.</span></div>
+
+        <!-- Login Form -->
+        <div id="loginBox" class="form-box">
+          <h2>Welcome Back</h2>
+          <p class="subtitle">Please enter your details to sign in.</p>
+
+          <form id="loginForm">
+            <div class="input-group">
+              <label>Email Address</label>
+              <input type="email" id="loginEmail" placeholder="e.g. hello@softedge.com" required>
+              <div class="focus-line"></div>
+            </div>
+
+            <div class="input-group">
+              <label>Password</label>
+              <input type="password" id="loginPassword" placeholder="••••••••" required>
+              <div class="focus-line"></div>
+            </div>
+
+            <button type="submit" class="btn">Sign In</button>
+          </form>
+
+          <div class="switch-text">
+            Don't have an account? <span onclick="toggleAuth('register')">Create an account</span>
+          </div>
+        </div>
+
+        <!-- Register Form -->
+        <div id="registerBox" class="form-box active">
+          <h2>Create Account</h2>
+          <p class="subtitle">Join us to start your project journey.</p>
+
+          <form id="registerForm">
+            <div class="input-group">
+              <label>Full Name</label>
+              <input type="text" id="regName" placeholder="John Doe" required>
+              <div class="focus-line"></div>
+            </div>
+
+            <div class="input-group">
+              <label>Email Address</label>
+              <input type="email" id="regEmail" placeholder="john@example.com" required>
+              <div class="focus-line"></div>
+            </div>
+
+            <div class="input-group">
+              <label>Password</label>
+              <input type="password" id="regPassword" placeholder="Minimum 8 characters" required>
+              <div class="focus-line"></div>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+          </form>
+
+          <div class="switch-text">
+            Already have an account? <span onclick="toggleAuth('login')">Sign in instead</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleAuth(type) {
+      const loginBox = document.getElementById('loginBox');
+      const registerBox = document.getElementById('registerBox');
+
+      if (type === 'register') {
+        loginBox.classList.remove('active');
+        setTimeout(() => {
+          registerBox.classList.add('active');
+        }, 300);
+      } else {
+        registerBox.classList.remove('active');
+        setTimeout(() => {
+          loginBox.classList.add('active');
+        }, 300);
+      }
+    }
+
+    // Existing Logic (Preserved and Integrated)
+    document.getElementById("registerForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("regName").value;
+      const email = document.getElementById("regEmail").value;
+      const password = document.getElementById("regPassword").value;
+
+      if (localStorage.getItem(email)) {
+        alert("User already exists!");
+        return;
+      }
+
+      const user = { name, email, password };
+      localStorage.setItem(email, JSON.stringify(user));
+
+      alert("Registration successful! You can now sign in.");
+      toggleAuth('login');
+    });
+
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const email = document.getElementById("loginEmail").value;
+      const password = document.getElementById("loginPassword").value;
+
+      const storedUser = JSON.parse(localStorage.getItem(email));
+
+      if (storedUser && storedUser.password === password) {
+        alert("Login successful!");
+        localStorage.setItem("currentUser", JSON.stringify(storedUser));
+        window.location.href = "index.html";
+      } else {
+        alert("Invalid email or password");
+      }
+    });
+  </script>
+</body>
+
+</html>

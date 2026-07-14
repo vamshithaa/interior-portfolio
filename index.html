@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoftEdge Interiors — Luxury Interior Design</title>
+  <meta name="description"
+    content="SoftEdge Interiors creates timeless, elegant residential and commercial spaces. Award-winning interior design studio specializing in bespoke luxury interiors.">
+  <link rel="stylesheet" href="style.css">
+  <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="logo">Soft<span>Edge</span></a>
+    <ul id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quiz.html" style="color:var(--color-accent);">Style Quiz</a></li>
+      <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-slider">
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1600&q=85');">
+      </div>
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=85');">
+      </div>
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600&q=85');">
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="section-label">Award-Winning Interior Design Studio</span>
+      <h1>Designing Timeless &amp; Elegant Spaces</h1>
+      <p class="hero-description">We transform homes and commercial spaces into refined sanctuaries that reflect your
+        unique vision, blending aesthetics with functionality.</p>
+      <div class="hero-buttons">
+        <a href="projects.html" class="btn btn-primary">View Our Work</a>
+        <a href="contact.html" class="btn btn-outline">Book Consultation</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      Scroll
+    </div>
+  </header>
+
+  <!-- ABOUT TEASER -->
+  <section class="section-padding">
+    <div class="container about-teaser">
+      <div class="about-teaser-img animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+          alt="Luxury interior design showcase">
+        <div class="experience-badge">
+          <span class="number">12+</span>
+          <span class="label">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-teaser-text animate-on-scroll">
+        <span class="section-label">Who We Are</span>
+        <h2>Crafting Spaces That Tell Your Story</h2>
+        <p>At SoftEdge Interiors, we believe every space has the potential to become extraordinary. Our team of
+          passionate designers combines timeless aesthetics with modern innovation to create interiors that are both
+          beautiful and livable.</p>
+        <p>From initial concept to final reveal, we guide you through every step of the design journey, ensuring your
+          vision is brought to life with meticulous attention to detail.</p>
+        <span class="signature">— The SoftEdge Team</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our Expertise</h2>
+      <p class="section-subtitle">We provide a comprehensive range of interior design services tailored to bring your
+        vision to life.</p>
+    </div>
+    <div class="container">
+      <div class="services-grid stagger-children">
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🏠</div>
+          <h3>Residential Design</h3>
+          <p>Complete home interiors designed around your lifestyle, from concept to installation.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🏢</div>
+          <h3>Commercial Spaces</h3>
+          <p>Functional and inspiring workplaces, retail stores, and hospitality environments.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🔨</div>
+          <h3>Renovation Planning</h3>
+          <p>Transforming existing spaces with strategic renovations that maximize impact.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">📐</div>
+          <h3>Space Planning</h3>
+          <p>Optimizing layouts for flow, functionality, and spatial harmony.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">🪑</div>
+          <h3>Furniture Curation</h3>
+          <p>Hand-selected furniture and décor sourced from the finest artisans worldwide.</p>
+        </div>
+        <div class="service-card animate-on-scroll">
+          <div class="icon">💡</div>
+          <h3>Lighting Design</h3>
+          <p>Ambient, accent, and task lighting solutions that set the perfect mood.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">Our Portfolio</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">A curated selection of our recent work showcasing diverse styles and transformations.
+      </p>
+    </div>
+    <div class="container">
+      <div class="project-grid stagger-children">
+        <div class="project-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=80" alt="Modern Living Room">
+          <div class="project-overlay">
+            <span class="category">Residential</span>
+            <h3>Modern Living Room</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" alt="Cozy Master Bedroom">
+          <div class="project-overlay">
+            <span class="category">Residential</span>
+            <h3>Cozy Dining Area</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="Designer Kitchen">
+          <div class="project-overlay">
+            <span class="category">Renovation</span>
+            <h3>Contemporary Minimalist</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Contemporary Villa">
+          <div class="project-overlay">
+            <span class="category">Residential</span>
+            <h3>Contemporary Villa</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll">
+          <img src="https://i.pinimg.com/736x/36/44/31/3644316c4d840befec59f5c0bf2b1529.jpg" alt="Boutique Hotel Lobby">
+          <div class="project-overlay">
+            <span class="category">Commercial</span>
+            <h3>Boutique Hotel Lobby</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80" alt="Luxury Exterior">
+          <div class="project-overlay">
+            <span class="category">Residential</span>
+            <h3>Luxury Exterior</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="350">0</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="280">0</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Design Awards</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">Client Stories</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-subtitle">Real experiences from homeowners and businesses who trusted us with their spaces.</p>
+    </div>
+    <div class="container">
+      <div class="testimonials-wrapper">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <span class="quote-icon">&ldquo;</span>
+            <blockquote>SoftEdge Interiors transformed our home beyond our wildest dreams. Every room feels like a
+              sanctuary — thoughtful, beautiful, and deeply personal.</blockquote>
+            <span class="client-name">Priya &amp; Arjun Sharma</span>
+            <span class="client-role">Residential Client, Hyderabad</span>
+          </div>
+          <div class="testimonial-slide">
+            <span class="quote-icon">&ldquo;</span>
+            <blockquote>Their attention to detail is unmatched. Our office space now reflects our brand identity
+              perfectly, and our team loves coming to work.</blockquote>
+            <span class="client-name">Ravi Kulkarni</span>
+            <span class="client-role">CEO, TechVista Solutions</span>
+          </div>
+          <div class="testimonial-slide">
+            <span class="quote-icon">&ldquo;</span>
+            <blockquote>From the very first consultation, I knew I was in good hands. The team exceeded expectations at
+              every stage of the renovation.</blockquote>
+            <span class="client-name">Neha Reddy</span>
+            <span class="client-role">Residential Client, Bangalore</span>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO TESTIMONIALS -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">Hear It From Them</span>
+      <h2 class="section-title">Client Video Stories</h2>
+      <p class="section-subtitle">Real homeowners share the story of their SoftEdge transformation journey.</p>
+    </div>
+    <div class="container">
+      <div class="video-cards-grid stagger-children">
+
+        <div class="video-card animate-on-scroll">
+          <div class="video-frame">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/4jnzf1yj48M"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+              loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-card-info">
+            <div class="v-stars">★★★★★</div>
+            <div class="v-name">Priya &amp; Arjun Sharma</div>
+            <div class="v-role">Full Villa Transformation, Hyderabad</div>
+          </div>
+        </div>
+
+        <div class="video-card animate-on-scroll">
+          <div class="video-frame">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/5W4scsGGZNE"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+              loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-card-info">
+            <div class="v-stars">★★★★★</div>
+            <div class="v-name">Ravi Kulkarni</div>
+            <div class="v-role">Office Design, Bangalore</div>
+          </div>
+        </div>
+
+        <div class="video-card animate-on-scroll">
+          <div class="video-frame">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/mJVuZiK9a6I"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+              loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-card-info">
+            <div class="v-stars">★★★★★</div>
+            <div class="v-name">Neha Reddy</div>
+            <div class="v-role">3BHK Residential Design, Bangalore</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="animate-on-scroll">Ready to Transform Your Space?</h2>
+      <p class="animate-on-scroll">Let's create something extraordinary together. Schedule a free consultation today.
+      </p>
+      <a href="contact.html" class="btn btn-primary animate-on-scroll">Get Started</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+          <p>Creating timeless interiors that balance comfort, elegance, and functionality. Trusted by homeowners and
+            businesses across India since 2013.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Spaces</a></li>
+            <li><a href="services.html">Renovation Planning</a></li>
+            <li><a href="services.html">Space Planning</a></li>
+            <li><a href="services.html">Lighting Design</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+            <li>📞 +91 82961 94772</li>
+            <li>✉️ vamshitharp@gmail.com</li>
+            <li>🕐 Mon – Sat: 10 AM – 7 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2025 SoftEdge Interiors. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

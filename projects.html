@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — SoftEdge Interiors</title>
+  <meta name="description" content="Browse our portfolio of completed interior design projects.">
+  <link rel="stylesheet" href="style.css">
+  <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Soft<span>Edge</span></a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quiz.html" style="color:var(--color-accent);">Style Quiz</a></li>
+      <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="page-hero">
+    <img src="https://i.pinimg.com/1200x/ff/76/f1/ff76f105267e87566d1d476d380cf445.jpg" alt="Interior design projects">
+    <div class="page-hero-content">
+      <h1>Our Projects</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Projects</p>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER TRANSFORMATIONS -->
+  <section class="section-padding ba-section">
+    <div class="container text-center">
+      <span class="section-label" style="color:var(--color-accent);">See the Difference</span>
+      <h2 class="section-title" style="color:#fff;">Before &amp; After</h2>
+      <p class="section-subtitle" style="color:rgba(255,255,255,0.6);">Drag the slider to reveal each stunning
+        transformation.</p>
+    </div>
+    <div class="container">
+      <div class="ba-grid">
+
+        <div class="ba-card animate-on-scroll">
+          <div class="ba-label">Living Room Transformation</div>
+          <div class="ba-container" id="baSlider1">
+            <img class="ba-before" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80"
+              alt="Before living room">
+            <img class="ba-after" src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=80"
+              alt="After living room">
+            <div class="ba-handle">
+              <div class="ba-line"></div>
+              <div class="ba-circle">&#8644;</div>
+            </div>
+            <div class="ba-badges"><span class="ba-badge">Before</span><span class="ba-badge after">After</span></div>
+          </div>
+        </div>
+
+        <div class="ba-card animate-on-scroll">
+          <div class="ba-label">Kitchen Makeover</div>
+          <div class="ba-container" id="baSlider2">
+            <img class="ba-before" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
+              alt="Before kitchen">
+            <img class="ba-after" src="https://i.pinimg.com/1200x/fa/4a/d2/fa4ad29d5baca48ddc70021e621c0633.jpg"
+              alt="After kitchen">
+            <div class="ba-handle">
+              <div class="ba-line"></div>
+              <div class="ba-circle">&#8644;</div>
+            </div>
+            <div class="ba-badges"><span class="ba-badge">Before</span><span class="ba-badge after">After</span></div>
+          </div>
+        </div>
+
+        <div class="ba-card animate-on-scroll">
+          <div class="ba-label">Bedroom Revamp</div>
+          <div class="ba-container" id="baSlider3">
+            <img class="ba-before" src="https://i.pinimg.com/1200x/64/a0/9d/64a09d41635a3ca2c91238fa0a735d17.jpg"
+              alt="Before bedroom">
+            <img class="ba-after" src="https://i.pinimg.com/736x/66/fe/49/66fe496bbf4d748b0b9e925bd7d5a9f3.jpg"
+              alt="After bedroom">
+            <div class="ba-handle">
+              <div class="ba-line"></div>
+              <div class="ba-circle">&#8644;</div>
+            </div>
+            <div class="ba-badges"><span class="ba-badge">Before</span><span class="ba-badge after">After</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Curated Portfolio</h2>
+      <p class="section-subtitle">Each project is a unique collaboration, shaped by our clients' dreams and our team's
+        expertise.</p>
+    </div>
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="renovation">Renovation</button>
+      </div>
+      <div class="project-grid stagger-children" id="projectGrid">
+        <div class="project-card animate-on-scroll" data-category="residential">
+          <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=80" alt="Modern Living Room">
+          <div class="project-overlay"><span class="category">Residential</span>
+            <h3>Modern Living Room</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="residential">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" alt="Cozy Master Bedroom">
+          <div class="project-overlay"><span class="category">Residential</span>
+            <h3>Cozy Master Bedroom</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="renovation">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="Designer Kitchen">
+          <div class="project-overlay"><span class="category">Renovation</span>
+            <h3>Designer Kitchen</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="residential">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Contemporary Villa">
+          <div class="project-overlay"><span class="category">Residential</span>
+            <h3>Contemporary Villa</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="commercial">
+          <img src="https://i.pinimg.com/736x/36/44/31/3644316c4d840befec59f5c0bf2b1529.jpg" alt="Boutique Hotel Lobby">
+          <div class="project-overlay"><span class="category">Commercial</span>
+            <h3>Boutique Hotel Lobby</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="residential">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80" alt="Luxury Exterior">
+          <div class="project-overlay"><span class="category">Residential</span>
+            <h3>Luxury Exterior</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="commercial">
+          <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800&q=80" alt="Modern Office Space">
+          <div class="project-overlay"><span class="category">Commercial</span>
+            <h3>Modern Office Space</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="renovation">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80" alt="Bathroom Renovation">
+          <div class="project-overlay"><span class="category">Renovation</span>
+            <h3>Bathroom Renovation</h3>
+          </div>
+        </div>
+        <div class="project-card animate-on-scroll" data-category="residential">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80" alt="Minimalist Study">
+          <div class="project-overlay"><span class="category">Residential</span>
+            <h3>Minimalist Study</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 360° IMMERSIVE TOURS -->
+  <section class="section-padding" style="background: var(--color-white);">
+    <div class="container text-center">
+      <span class="section-label">Immersive Experience</span>
+      <h2 class="section-title">360&deg; Room Tours</h2>
+      <p class="section-subtitle">Step inside our completed spaces. Explore every corner with interactive panoramic
+        views.</p>
+    </div>
+    <div class="container">
+      <div class="tours-grid stagger-children">
+
+        <div class="tour-card animate-on-scroll">
+          <div class="tour-iframe-wrap">
+            <iframe src="https://my.matterport.com/show/?m=j4RZx7ZGM6T" frameborder="0" allow="xr-spatial-tracking; fullscreen" allowfullscreen loading="eager"></iframe>
+          </div>
+          <div class="tour-info">
+            <span class="tour-cat">Residential</span>
+            <h4>Modern Villa — Full Tour</h4>
+          </div>
+        </div>
+
+        <div class="tour-card animate-on-scroll">
+          <div class="tour-iframe-wrap">
+            <iframe src="https://my.matterport.com/show/?m=j4RZx7ZGM6T" frameborder="0" allow="xr-spatial-tracking; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="tour-info">
+            <span class="tour-cat">Commercial</span>
+            <h4>Boutique Office Space</h4>
+          </div>
+        </div>
+
+        <div class="tour-card animate-on-scroll">
+          <div class="tour-iframe-wrap">
+            <iframe src="https://my.matterport.com/show/?m=Zh14WDtkjdC" frameborder="0" allow="xr-spatial-tracking; fullscreen" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="tour-info">
+            <span class="tour-cat">Residential</span>
+            <h4>Luxury Apartment</h4>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2 class="animate-on-scroll">Like What You See?</h2>
+      <p class="animate-on-scroll">Let's discuss how we can create a space that's uniquely yours.</p>
+      <a href="contact.html" class="btn btn-primary animate-on-scroll">Start Your Project</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+          <p>Creating timeless interiors that balance comfort, elegance, and functionality.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Spaces</a></li>
+            <li><a href="services.html">Renovation Planning</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+            <li>📞 +91 82961 94772</li>
+            <li>✉️ vamshitharp@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 SoftEdge Interiors. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX OVERLAY -->
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lbImg" src="" alt="">
+      <div class="lightbox-caption">
+        <span class="lb-cat" id="lbCat"></span>
+        <span class="lb-title" id="lbTitle"></span>
+      </div>
+      <button class="lb-prev" id="lbPrev">&#8249;</button>
+      <button class="lb-next" id="lbNext">&#8250;</button>
+    </div>
+    <button class="lb-close" id="lbClose">&#10005;</button>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    /* ── Before/After Sliders ──────────────────── */
+    document.querySelectorAll('.ba-container').forEach(container => {
+      const handle = container.querySelector('.ba-handle');
+      const afterImg = container.querySelector('.ba-after');
+      let dragging = false;
+
+      function move(clientX) {
+        const rect = container.getBoundingClientRect();
+        let p = Math.max(2, Math.min(98, ((clientX - rect.left) / rect.width) * 100));
+        afterImg.style.clipPath = 'polygon(' + p + '% 0, 100% 0, 100% 100%, ' + p + '% 100%)';
+        handle.style.left = p + '%';
+      }
+
+      handle.addEventListener('mousedown', e => { dragging = true; e.preventDefault(); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+      window.addEventListener('mousemove', e => { if (dragging) move(e.clientX); });
+      handle.addEventListener('touchstart', e => { dragging = true; e.preventDefault(); }, { passive: false });
+      window.addEventListener('touchend', () => { dragging = false; });
+      window.addEventListener('touchmove', e => { if (dragging) move(e.touches[0].clientX); }, { passive: true });
+    });
+
+    /* ── Lightbox ──────────────────────────────── */
+    const LB_DATA = [];
+    document.querySelectorAll('.project-card').forEach((card, i) => {
+      const img = card.querySelector('img');
+      const cat = card.querySelector('.category');
+      const ttl = card.querySelector('h3');
+      LB_DATA.push({
+        src: img ? img.src : '',
+        cat: cat ? cat.textContent : '',
+        title: ttl ? ttl.textContent : ''
+      });
+      card.style.cursor = 'zoom-in';
+      card.addEventListener('click', () => openLightbox(i));
+    });
+
+    const overlay = document.getElementById('lightboxOverlay');
+    const lbImg = document.getElementById('lbImg');
+    const lbCat = document.getElementById('lbCat');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbCounter = document.getElementById('lbCounter');
+    let current = 0;
+
+    function openLightbox(idx) {
+      current = idx;
+      updateLightbox();
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      overlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightbox() {
+      const d = LB_DATA[current];
+      lbImg.src = d.src;
+      lbCat.textContent = d.cat;
+      lbTitle.textContent = d.title;
+      lbCounter.textContent = (current + 1) + ' / ' + LB_DATA.length;
+    }
+
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrev').addEventListener('click', () => { current = (current - 1 + LB_DATA.length) % LB_DATA.length; updateLightbox(); });
+    document.getElementById('lbNext').addEventListener('click', () => { current = (current + 1) % LB_DATA.length; updateLightbox(); });
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (!overlay.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') { current = (current - 1 + LB_DATA.length) % LB_DATA.length; updateLightbox(); }
+      if (e.key === 'ArrowRight') { current = (current + 1) % LB_DATA.length; updateLightbox(); }
+    });
+
+    /* ── Tour iframe fallback for first 3D model ───────────────── */
+    (function() {
+      const tourIframes = Array.from(document.querySelectorAll('.tours-grid .tour-card iframe'));
+      if (!tourIframes.length) return;
+
+      const first = tourIframes[0];
+      const backupFrame = tourIframes[1] || tourIframes[2] || null;
+      if (!backupFrame) return;
+
+      function swapToBackup() {
+        try {
+          const clone = backupFrame.cloneNode(true);
+          clone.removeAttribute('loading');
+          clone.setAttribute('loading', 'eager');
+          first.parentNode.replaceChild(clone, first);
+          console.log('projects: swapped first tour iframe to backup.');
+        } catch (e) {
+          console.warn('projects: failed to swap iframe', e);
+        }
+      }
+
+      let resolved = false;
+      const timer = setTimeout(() => {
+        if (resolved) return;
+        swapToBackup();
+        resolved = true;
+      }, 8000);
+
+      first.addEventListener('load', () => {
+        resolved = true;
+        clearTimeout(timer);
+        console.log('projects: first tour iframe loaded successfully.');
+      });
+
+      // note: many cross-origin iframes don't fire 'error', but this covers some cases
+      first.addEventListener('error', () => {
+        if (resolved) return;
+        swapToBackup();
+        resolved = true;
+        clearTimeout(timer);
+      });
+    })();
+  </script>
+</body>
+
+</html>

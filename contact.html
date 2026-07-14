@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — SoftEdge Interiors</title>
+  <meta name="description"
+    content="Get in touch with SoftEdge Interiors. Book a free consultation for your interior design project.">
+  <link rel="stylesheet" href="style.css">
+  <script src="auth-guard.js"></script>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Soft<span>Edge</span></a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="quiz.html" style="color:var(--color-accent);">Style Quiz</a></li>
+      <li><a href="#" onclick="logout()" class="logout-btn">Logout</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="page-hero">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80" alt="Contact us">
+    <div class="page-hero-content">
+      <h1>Get In Touch</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</p>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Left: Info + Map -->
+        <div>
+          <div class="animate-on-scroll">
+            <span class="section-label">Contact Information</span>
+            <h2 class="section-title" style="text-align:left; margin-bottom:12px;">Let's Start a Conversation</h2>
+            <p style="color:var(--color-grey-600); font-weight:300; margin-bottom:32px; line-height:1.8;">Have a project
+              in mind? We'd love to hear about it. Reach out and we'll get back to you within 24 hours.</p>
+          </div>
+          <div class="contact-info-grid stagger-children">
+            <div class="contact-info-card animate-on-scroll">
+              <span class="icon">📍</span>
+              <h4>Visit Us</h4>
+              <p>BTM Layout 14th main road, Bangalore 560076</p>
+            </div>
+            <div class="contact-info-card animate-on-scroll">
+              <span class="icon">📞</span>
+              <h4>Call Us</h4>
+              <p>+91 82961 94772</p>
+            </div>
+            <div class="contact-info-card animate-on-scroll">
+              <span class="icon">✉️</span>
+              <h4>Email Us</h4>
+              <p>vamshitharp@gmail.com</p>
+            </div>
+            <div class="contact-info-card animate-on-scroll">
+              <span class="icon">🕐</span>
+              <h4>Business Hours</h4>
+              <p>Mon – Sat: 10 AM – 7 PM</p>
+            </div>
+          </div>
+          <div class="map-container animate-on-scroll">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15555.63896519511!2d77.61259005!3d12.913522399999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae14fdc2cd0021%3A0x73d6268cbfb9cda4!2sUDUPI%20GARDEN%2C%20Stage%202%2C%20BTM%2C%20Bengaluru%2C%20Karnataka%20560076!5e0!3m2!1sen!2sin!4v1772367814975!5m2!1sen!2sin"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form animate-on-scroll">
+          <h3>Book a Free Consultation</h3>
+          <p>Fill out the form below and our team will reach out to schedule your consultation.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX">
+              </div>
+              <div class="form-group">
+                <label for="projectType">Project Type</label>
+                <select id="projectType">
+                  <option value="">Select type</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="renovation">Renovation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget">
+                <option value="">Select budget range</option>
+                <option value="under-3l">Under ₹3 Lakhs</option>
+                <option value="3l-7l">₹3 – 7 Lakhs</option>
+                <option value="7l-15l">₹7 – 15 Lakhs</option>
+                <option value="15l-plus">₹15 Lakhs+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Us About Your Project</label>
+              <textarea id="message" rows="5"
+                placeholder="Describe your space, goals, and any inspiration..."></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+
+            <!-- DATE PICKER -->
+            <div class="date-picker-section">
+              <h4>📅 Prefer a specific date? Schedule your consultation</h4>
+              <div class="dp-calendar-header">
+                <button type="button" class="dp-nav-btn" id="dpPrev">&#8249;</button>
+                <div class="dp-month-label" id="dpMonthLabel"></div>
+                <button type="button" class="dp-nav-btn" id="dpNext">&#8250;</button>
+              </div>
+              <div class="dp-grid" id="dpGrid"></div>
+              <div class="dp-slots" id="dpSlots" style="display:none;">
+                <div class="dp-slots-label">Available time slots</div>
+                <div class="dp-time-grid" id="dpTimeGrid"></div>
+              </div>
+              <input type="hidden" id="selectedDateTime" name="selectedDateTime">
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="footer-logo">Soft<span>Edge</span></a>
+          <p>Creating timeless interiors that balance comfort, elegance, and functionality.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Pinterest">📌</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Residential Design</a></li>
+            <li><a href="services.html">Commercial Spaces</a></li>
+            <li><a href="services.html">Renovation Planning</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li>📍 BTM Layout 14th main road, Bangalore 560076</li>
+            <li>📞 +91 82961 94772</li>
+            <li>✉️ vamshitharp@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2025 SoftEdge Interiors. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+  <script>
+    /* Date Picker Calendar */
+    (function () {
+      const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      const TIMES = ['10:00 AM', '11:00 AM', '12:00 PM', '1:00 PM', '2:00 PM', '3:00 PM', '4:00 PM', '5:00 PM', '6:00 PM', '7:00 PM'];
+      const now = new Date();
+      let year = now.getFullYear(), month = now.getMonth();
+      let selectedDate = null, selectedTime = null;
+
+      function renderCalendar() {
+        const label = document.getElementById('dpMonthLabel');
+        const grid = document.getElementById('dpGrid');
+        if (!label || !grid) return;
+        label.textContent = MONTHS[month] + ' ' + year;
+        const firstDay = new Date(year, month, 1).getDay();
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+        const today = new Date();
+
+        let html = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'].map(d => '<div class="dp-dow">' + d + '</div>').join('');
+        for (let i = 0; i < firstDay; i++) html += '<div class="dp-day empty"></div>';
+        for (let d = 1; d <= daysInMonth; d++) {
+          const date = new Date(year, month, d);
+          const isPast = date < new Date(today.getFullYear(), today.getMonth(), today.getDate());
+          const isSunday = date.getDay() === 0;
+          const isToday = date.toDateString() === today.toDateString();
+          const isSelected = selectedDate && date.toDateString() === selectedDate.toDateString();
+          let cls = 'dp-day';
+          if (isPast || isSunday) cls += ' disabled';
+          else if (isSelected) cls += ' selected';
+          else if (isToday) cls += ' today';
+          const disabled = (isPast || isSunday) ? '' : 'onclick="selectDate(' + year + ',' + month + ',' + d + ')"';
+          html += '<div class="' + cls + '" ' + disabled + '>' + d + '</div>';
+        }
+        grid.innerHTML = html;
+      }
+
+      window.selectDate = function (y, m, d) {
+        selectedDate = new Date(y, m, d);
+        selectedTime = null;
+        renderCalendar();
+        const slots = document.getElementById('dpSlots');
+        const tg = document.getElementById('dpTimeGrid');
+        slots.style.display = 'block';
+        const dayLabel = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][selectedDate.getDay()];
+        tg.innerHTML = TIMES.map(t =>
+          '<button type="button" class="dp-time-slot" onclick="selectTime(this,\'' + t + '\')">' + t + '</button>'
+        ).join('');
+      };
+
+      window.selectTime = function (el, t) {
+        document.querySelectorAll('.dp-time-slot').forEach(b => b.classList.remove('selected'));
+        el.classList.add('selected');
+        selectedTime = t;
+        if (selectedDate) {
+          const fmt = selectedDate.toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+          document.getElementById('selectedDateTime').value = fmt + ' at ' + t;
+        }
+      };
+
+      document.getElementById('dpPrev').addEventListener('click', () => {
+        month--; if (month < 0) { month = 11; year--; } renderCalendar();
+      });
+      document.getElementById('dpNext').addEventListener('click', () => {
+        month++; if (month > 11) { month = 0; year++; } renderCalendar();
+      });
+
+      renderCalendar();
+    })();
+  </script>
+</body>
+
+</html>
